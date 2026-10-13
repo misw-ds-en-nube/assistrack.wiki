@@ -7,11 +7,10 @@
 
 ## 2. Diagrama entidad-relación
  
-<img src="https://github.com/user-attachments/assets/9533d05e-a50f-455b-b5e9-30d98ac22216" 
+ 
+<img src="https://github.com/user-attachments/assets/d2a1e113-2630-440c-8c2a-12e87c60b976"
      alt="Modelo entidad-relación" >
-
-*Lectura del diagrama y conclusiones:* <!-- -->
-
+ 
 ## 3. Entidades
 
 | Entidad | Descripción | Reglas relacionadas |
