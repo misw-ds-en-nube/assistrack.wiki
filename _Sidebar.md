@@ -2,8 +2,10 @@
 
 * [Home](Home) 
 
+**Contexto**
+- [Reglas de negocio](Reglas-de-Negocio)
 ---
-### **Arquitectura**
+### **Arquitectura** 
 - [Arquitectura general](Arquitectura-General)
   - [Modelo de componentes](Arquitectura-Componentes)
   - [Modelo de despliegue](Arquitectura-Despliegue)
@@ -13,12 +15,11 @@
 ---
 ### **Implementación**
 - [API REST](API-REST)
-- [Reglas de negocio implementadas](Reglas-de-Negocio)
 - [Instalación y ejecución](Instalacion-y-Ejecucion)
 
 ---
-### Reporte de deuda técnica
 
+### **Deuda técnica**
 - [Reporte de deuda técnica](Deuda-Tecnica)
 
  
