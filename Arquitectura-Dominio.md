@@ -19,9 +19,10 @@
 | Reporte tardío | <!-- --> |
 | Reporte PDF | <!-- --> |
 
-## 3. Diagrama del modelo de dominio
-
-<!-- ![Modelo de dominio](imagenes/modelo-dominio.png) -->
+## 3. Diagrama del modelo de dominio 
+   
+<img src="https://github.com/user-attachments/assets/52e678c0-ec2b-439e-a389-4df76581c815"
+     alt="Modelo entidad-relación" >
 
 *Lectura del diagrama y conclusiones:* <!-- -->
 
