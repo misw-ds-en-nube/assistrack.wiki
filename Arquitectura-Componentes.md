@@ -9,6 +9,12 @@
 
 <!-- ![Diagrama de componentes](imagenes/componentes.png) -->
 
+ 
+
+<img src="https://github.com/user-attachments/assets/171b9378-ba5b-4ab6-9830-dc3fccb217df"
+     alt="Modelo entidad-relación" >
+
+
 *Lectura del diagrama y conclusiones:* <!-- -->
 
 ## 3. Estructura del backend
