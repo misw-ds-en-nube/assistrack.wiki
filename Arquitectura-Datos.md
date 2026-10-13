@@ -6,9 +6,9 @@
 <!-- Qué se almacena y por qué se modela así. -->
 
 ## 2. Diagrama entidad-relación
-
  
-<img width="2642" height="1231" alt="diagramas-entrega-1-Modelo entidad-relación drawio" src="https://github.com/user-attachments/assets/f88a7e55-a28c-4642-873c-e14a31dd9a6a" />
+<img src="https://github.com/user-attachments/assets/9533d05e-a50f-455b-b5e9-30d98ac22216" 
+     alt="Modelo entidad-relación" >
 
 *Lectura del diagrama y conclusiones:* <!-- -->
 
