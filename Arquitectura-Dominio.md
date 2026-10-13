@@ -2,8 +2,35 @@
 
 > Grupo <!-- No. --> · Entrega 1 · [Home](Home)
 
-## 1. Propósito
-<!-- Qué representa el dominio del problema (seguimiento semanal de monitores y asistentes graduados) y en qué se diferencia del [modelo de datos](Arquitectura-Datos): aquí se modelan conceptos y reglas, no tablas. -->
+
+## 1. Propósito y alcance del modelo de dominio
+
+### 1.1. Propósito
+
+El modelo de dominio tiene como propósito representar los conceptos, relaciones y reglas de negocio que rigen el seguimiento semanal de las actividades realizadas por monitores y asistentes graduados en cursos y proyectos académicos.
+
+Este modelo busca establecer una comprensión común del problema y servir como base para el diseño e implementación del backend, identificando los elementos fundamentales del sistema, sus responsabilidades y las restricciones que deben cumplirse para garantizar la consistencia de la información.
+
+A diferencia del modelo de datos, que define cómo se organiza y almacena la información en la base de datos, el modelo de dominio se enfoca en representar los conceptos del negocio, sus comportamientos y las reglas que determinan cómo interactúan.
+
+### 1.2. Alcance
+
+El modelo de dominio comprende los siguientes aspectos:
+
+- **Usuarios y roles:** identificación de los actores del sistema y sus responsabilidades, considerando que una persona puede desempeñar diferentes roles.
+- **Períodos académicos:** definición de los períodos que regulan la creación de cursos y proyectos.
+- **Cursos y proyectos:** representación de los espacios académicos supervisados por los profesores.
+- **Vinculaciones:** asociación de monitores y asistentes graduados a cursos o proyectos, incluyendo el rol desempeñado y las horas semanales contratadas.
+- **Seguimiento semanal:** registro de las tareas realizadas, el tiempo invertido, los estados de las actividades y su asociación con una semana operativa.
+- **Reglas de negocio:** restricciones relacionadas con las horas contratadas, la cantidad de monitorías, la combinación de roles y las condiciones temporales de los registros.
+- **Reportes semanales:** representación de los reportes individuales generados mediante inteligencia artificial a partir de las actividades registradas.
+
+Para la primera entrega, el modelo se concentra en los conceptos y comportamientos necesarios para la implementación del backend, conforme a las restricciones de alcance definidas en la documentación del proyecto.
+
+Quedan fuera del alcance funcional de esta entrega la detección automática de ausencia de reporte, las notificaciones internas, los procesos formales de revisión, aprobación o rechazo de tareas, el restablecimiento de contraseñas por parte del administrador y la desactivación de usuarios. Tampoco se requiere implementar el frontend.
+
+Estas exclusiones corresponden al alcance de implementación de la primera entrega y no necesariamente al alcance futuro del sistema.
+
 
 ## 2. Glosario del dominio
 
