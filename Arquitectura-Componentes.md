@@ -6,11 +6,7 @@
 <!-- Qué muestra esta vista y qué pregunta responde. -->
 
 ## 2. Diagrama de componentes
-
-<!-- ![Diagrama de componentes](imagenes/componentes.png) -->
-
  
-
 <img src="https://github.com/user-attachments/assets/171b9378-ba5b-4ab6-9830-dc3fccb217df"
      alt="Modelo entidad-relación" >
 
