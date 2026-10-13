@@ -6,8 +6,10 @@
 <!-- Qué infraestructura describe y bajo qué entorno (local con Docker Compose, Linux). -->
 
 ## 2. Diagrama de despliegue
+  
 
-<!-- ![Diagrama de despliegue](imagenes/despliegue.png) -->
+<img src="https://github.com/user-attachments/assets/e2318882-27e6-4cec-92db-b3e74493f255"
+     alt="Modelo entidad-relación" >
 
 *Lectura del diagrama y conclusiones:* <!-- -->
 
