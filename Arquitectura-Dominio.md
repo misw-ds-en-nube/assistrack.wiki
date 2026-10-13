@@ -32,19 +32,22 @@ Quedan fuera del alcance funcional de esta entrega la detección automática de 
 Estas exclusiones corresponden al alcance de implementación de la primera entrega y no necesariamente al alcance futuro del sistema.
 
 
+
 ## 2. Glosario del dominio
 
 | Término | Definición |
 |---|---|
-| Usuario | <!-- --> |
-| Rol | <!-- administrador, profesor, monitor, asistente graduado --> |
-| Período académico | <!-- --> |
-| Curso / Proyecto | <!-- espacio académico --> |
-| Vinculación | <!-- persona + espacio + rol + horas contratadas --> |
-| Tarea | <!-- --> |
-| Semana operativa | <!-- lunes a domingo --> |
-| Reporte tardío | <!-- --> |
-| Reporte PDF | <!-- --> |
+| Usuario | Persona registrada en el sistema que puede acceder a las funcionalidades e información correspondientes a sus roles asignados. |
+| Rol | Función que desempeña un usuario en el sistema o dentro de una vinculación académica. Los roles contemplados son administrador, profesor, monitor y asistente graduado. |
+| Período académico | Intervalo de tiempo definido por la institución, identificado mediante un código, fechas de inicio y cierre, y un estado que determina si está habilitado para la creación de cursos y proyectos. |
+| Espacio académico | Curso o proyecto registrado en la plataforma, asociado a un período académico y bajo la responsabilidad de un profesor. |
+| Vinculación | Asociación entre un usuario y un espacio académico que establece el rol desempeñado, las horas semanales contratadas y el profesor responsable. |
+| Horas contratadas | Cantidad de horas semanales asignadas a una persona en una vinculación. No pueden modificarse después de su creación, excepto mediante una rectificación administrativa autorizada. |
+| Tarea | Registro de una actividad realizada por un monitor o asistente graduado, asociado a una vinculación y a una semana específica. Incluye título, descripción, estado, horas invertidas y observaciones. Puede incluir archivos adjuntos. |
+| Estado de tarea | Condición de una tarea registrada. Los valores permitidos son abierto, en desarrollo y finalizado. |
+| Semana operativa | Unidad temporal utilizada para el seguimiento de actividades. Comienza el lunes y termina el domingo. |
+| Reporte tardío | Registro de una actividad correspondiente a una semana ya cerrada. Se identifica automáticamente como tardío y no puede modificarse después de su creación. |
+| Reporte PDF | Documento individual generado mediante inteligencia artificial a partir de las actividades, descripciones, observaciones y horas reportadas por un monitor o asistente graduado durante una semana determinada. |
 
 ## 3. Diagrama del modelo de dominio 
    
