@@ -7,7 +7,8 @@
 
 ## 2. Diagrama entidad-relación
 
-<!-- ![Diagrama entidad-relación](imagenes/modelo-datos.png) -->
+ 
+<img width="2642" height="1231" alt="diagramas-entrega-1-Modelo entidad-relación drawio" src="https://github.com/user-attachments/assets/f88a7e55-a28c-4642-873c-e14a31dd9a6a" />
 
 *Lectura del diagrama y conclusiones:* <!-- -->
 
