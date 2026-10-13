@@ -7,8 +7,8 @@
 
 ## 2. Diagrama entidad-relación
  
- 
-<img src="https://github.com/user-attachments/assets/d2a1e113-2630-440c-8c2a-12e87c60b976"
+  
+<img src="https://github.com/user-attachments/assets/75e43a3c-d262-4b9a-b378-80bab9d3793e"
      alt="Modelo entidad-relación" >
  
 ## 3. Entidades
