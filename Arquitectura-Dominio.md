@@ -31,23 +31,29 @@ Quedan fuera del alcance funcional de esta entrega la detección automática de 
 
 Estas exclusiones corresponden al alcance de implementación de la primera entrega y no necesariamente al alcance futuro del sistema.
 
-
-
 ## 2. Glosario del dominio
+
+El glosario establece un lenguaje común para describir los conceptos del sistema de seguimiento semanal de monitores y asistentes graduados, facilitando su comprensión y uso consistente durante el diseño y desarrollo de la solución.
 
 | Término | Definición |
 |---|---|
-| Usuario | Persona registrada en el sistema que puede acceder a las funcionalidades e información correspondientes a sus roles asignados. |
-| Rol | Función que desempeña un usuario en el sistema o dentro de una vinculación académica. Los roles contemplados son administrador, profesor, monitor y asistente graduado. |
-| Período académico | Intervalo de tiempo definido por la institución, identificado mediante un código, fechas de inicio y cierre, y un estado que determina si está habilitado para la creación de cursos y proyectos. |
-| Espacio académico | Curso o proyecto registrado en la plataforma, asociado a un período académico y bajo la responsabilidad de un profesor. |
-| Vinculación | Asociación entre un usuario y un espacio académico que establece el rol desempeñado, las horas semanales contratadas y el profesor responsable. |
-| Horas contratadas | Cantidad de horas semanales asignadas a una persona en una vinculación. No pueden modificarse después de su creación, excepto mediante una rectificación administrativa autorizada. |
-| Tarea | Registro de una actividad realizada por un monitor o asistente graduado, asociado a una vinculación y a una semana específica. Incluye título, descripción, estado, horas invertidas y observaciones. Puede incluir archivos adjuntos. |
-| Estado de tarea | Condición de una tarea registrada. Los valores permitidos son abierto, en desarrollo y finalizado. |
-| Semana operativa | Unidad temporal utilizada para el seguimiento de actividades. Comienza el lunes y termina el domingo. |
+| Usuario | Persona registrada en la plataforma que puede autenticarse y acceder a las funcionalidades correspondientes a los roles que tiene asignados. |
+| Rol | Perfil que determina las funciones y permisos de un usuario dentro del sistema. Los roles disponibles son administrador, profesor, monitor y asistente graduado. |
+| Asignación de rol (UsuarioRol) | Asociación que establece qué roles tiene asignados un usuario. Una persona puede tener varios roles simultáneamente. |
+| Período académico | Ciclo académico identificado por un código, fechas de inicio y cierre, y un estado. Determina cuándo está habilitada la creación de cursos y proyectos. |
+| Espacio académico | Curso o proyecto asociado a un período académico y bajo la responsabilidad de un profesor. Puede encontrarse activo o cerrado. |
+| Vinculación | Asociación entre un usuario, un rol de monitor o asistente graduado y un espacio académico. Establece las horas semanales contratadas y permite gestionar de manera independiente cada participación académica. |
+| Horas contratadas | Cantidad de horas semanales establecidas para una vinculación. No pueden modificarse mediante operaciones ordinarias, salvo rectificación administrativa autorizada. |
+| Rectificación de vinculación | Corrección excepcional realizada por un administrador sobre una vinculación existente. Permite conservar un historial de los valores anteriores y nuevos, el responsable y el motivo del cambio. |
+| Tarea | Registro de una actividad realizada por un monitor o asistente graduado dentro de una vinculación y una semana determinada. Contiene título, descripción, estado, horas invertidas y observaciones. |
+| Estado de tarea | Condición de una tarea. Los únicos valores permitidos son abierto, en desarrollo y finalizado. |
+| Adjunto | Archivo asociado a una tarea que sirve como evidencia complementaria de una actividad registrada. |
+| Semana operativa | Intervalo temporal utilizado para el seguimiento de actividades. Comienza el lunes y finaliza el domingo. |
+| Horas reportadas | Tiempo invertido en una tarea, registrado en horas enteras. Se diferencia de las horas semanales contratadas en una vinculación. |
 | Reporte tardío | Registro de una actividad correspondiente a una semana ya cerrada. Se identifica automáticamente como tardío y no puede modificarse después de su creación. |
-| Reporte PDF | Documento individual generado mediante inteligencia artificial a partir de las actividades, descripciones, observaciones y horas reportadas por un monitor o asistente graduado durante una semana determinada. |
+| Lote de reportes | Solicitud realizada manualmente por un profesor para generar reportes individuales de sus monitores y asistentes graduados correspondientes a una semana específica. |
+| Reporte semanal | Documento individual en formato PDF generado mediante inteligencia artificial, que sintetiza las tareas, descripciones, observaciones y horas reportadas por una persona durante una semana determinada, sin evaluar su desempeño. |
+
 
 ## 3. Diagrama del modelo de dominio 
    
