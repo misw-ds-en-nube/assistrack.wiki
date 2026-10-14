@@ -1,6 +1,6 @@
 # Modelo de despliegue
 
-> Grupo <!-- No. --> · Entrega 1 · [Arquitectura general](Arquitectura-General)
+> Grupo 4 · Entrega 1 · [Arquitectura general](Arquitectura-General)
 
 ## 1. Propósito
 <!-- Qué infraestructura describe y bajo qué entorno (local con Docker Compose, Linux). -->

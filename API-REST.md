@@ -1,6 +1,6 @@
 # API REST
 
-> Grupo <!-- No. --> · Entrega 1 · [Home](Home)
+> Grupo 4 · Entrega 1 · [Home](Home)
 
 ## 1. Convenciones generales
 

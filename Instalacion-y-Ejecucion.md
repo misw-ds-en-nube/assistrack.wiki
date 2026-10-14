@@ -1,6 +1,6 @@
 # Instalación y ejecución
 
-> Grupo <!-- No. --> · Entrega 1 · [Home](Home)
+> Grupo 4 · Entrega 1 · [Home](Home)
 
 Esta guía debe permitir levantar y revisar el sistema siguiendo solo estos pasos.
 

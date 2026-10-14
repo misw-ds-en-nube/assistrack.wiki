@@ -1,6 +1,6 @@
 # Reglas de negocio implementadas
 
-> Grupo <!-- No. --> · Entrega 1 · [Home](Home)
+> Grupo 4 · Entrega 1 · [Home](Home)
 
 Trazabilidad entre cada regla, su implementación y la prueba que la verifica.
 

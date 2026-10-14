@@ -1,6 +1,6 @@
 # Reporte de deuda técnica
 
-> Grupo <!-- No. --> · Entrega 1 · [Home](Home)
+> Grupo 4 · Entrega 1 · [Home](Home)
 
 ## 1. Introducción
 - **Versión analizada:** <!-- commit / tag entrega-1 -->

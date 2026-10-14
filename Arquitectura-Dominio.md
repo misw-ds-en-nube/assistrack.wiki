@@ -1,6 +1,6 @@
 # Modelo de dominio
 
-> Grupo <!-- No. --> · Entrega 1 · [Home](Home)
+> Grupo 4 · Entrega 1 · [Home](Home)
 
 
 ## 1. Propósito y alcance del modelo de dominio

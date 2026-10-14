@@ -1,6 +1,6 @@
 # Arquitectura general
 
-> Grupo <!-- No. --> · Entrega 1 · [Home](Home)
+> Grupo 4 · Entrega 1 · [Home](Home)
 
 Esta página es el punto de entrada de la arquitectura. Resume la solución y enlaza con las páginas de detalle.
 

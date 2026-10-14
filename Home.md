@@ -1,4 +1,4 @@
-### Equipo 
+### Equipo · Grupo 4
 
 | Integrante  | GitHub | Correo institucional |
 | --- | --- | --- |

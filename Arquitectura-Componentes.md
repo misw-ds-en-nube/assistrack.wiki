@@ -1,6 +1,6 @@
 # Modelo de componentes
 
-> Grupo <!-- No. --> · Entrega 1 · [Arquitectura general](Arquitectura-General)
+> Grupo 4 · Entrega 1 · [Arquitectura general](Arquitectura-General)
 
 ## 1. Propósito
 <!-- Qué muestra esta vista y qué pregunta responde. -->

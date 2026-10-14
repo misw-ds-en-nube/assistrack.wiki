@@ -1,6 +1,6 @@
 # Modelo de datos
 
-> Grupo <!-- No. --> · Entrega 1 · [Arquitectura general](Arquitectura-General)
+> Grupo 4 · Entrega 1 · [Arquitectura general](Arquitectura-General)
 
 ## 1. Propósito
 
